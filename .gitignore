@@ -1,0 +1,17 @@
+# 课程下发材料（模板/样例，不纳入仓库）
+参考/
+
+# 系统/工具文件
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.log
+
+# 开发环境
+.venv/
+venv/
+__pycache__/
+node_modules/
+dist/
+build/
